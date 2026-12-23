@@ -1,9 +1,9 @@
 # 👋 Hi, I'm Bishal Ghosh
 
-🎓 Final-year B.Tech CSE (Cyber Security) student at Jain University, graduating 2027
-🔐 Certified Ethical Hacker (CEH v13)
-🛡️ Interested in SOC analysis, VAPT and security tooling
-🚀 Always learning, always building
+ Final-year B.Tech CSE (Cyber Security) student at Jain University, graduating 2027
+ Certified Ethical Hacker (CEH v13)
+ Interested in SOC analysis, VAPT and security tooling
+ Always learning, always building
 
 ---
 
@@ -23,11 +23,11 @@
 
 ## 🏆 Achievements
 
-- 🥇 **1st place**, M-Code Hackathon conducted by IIEST
-- 🥈 **2nd place**, "Chaos or Release" Cybersecurity Event organized by X-Ops Club, Jain University (March 25, 2026)
-- 🎯 **TryHackMe:** 200+ rooms completed, top 2% rank
-- 🧪 **PortSwigger Web Security Academy:** 30+ labs solved (SQL injection, XSS, authentication, access control, CSRF, DOM-based vulnerabilities, path traversal) with published write-ups
-- 🚩 **picoCTF:** 20+ challenges completed
+-  **1st place**, M-Code Hackathon conducted by IIEST
+-  **2nd place**, "Chaos or Release" Cybersecurity Event organized by X-Ops Club, Jain University (March 25, 2026)
+-  **TryHackMe:** 200+ rooms completed, top 2% rank
+-  **PortSwigger Web Security Academy:** 30+ labs solved (SQL injection, XSS, authentication, access control, CSRF, DOM-based vulnerabilities, path traversal) with published write-ups
+-  **picoCTF:** 20+ challenges completed
 - Participated in multiple hackathons and online/offline CTF competitions
 
 ---
