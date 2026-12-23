@@ -43,8 +43,8 @@
 
 ## 📫 Connect
 
-- LinkedIn: [your-linkedin-link](#)
-- Write-ups: [your-writeups-link](#)
+- LinkedIn: [https://www.linkedin.com/in/bishal-ghosh-0ab072374/](#)
+
 
   
 ---
