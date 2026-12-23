@@ -1,33 +1,50 @@
 # 👋 Hi, I'm Bishal Ghosh
 
-🎓 Computer Science Student  
-🔐 Cybersecurity Enthusiast  
-💻 Passionate about Building Secure & Scalable Applications  
-🚀 Always Learning | Always Building  
+🎓 Final-year B.Tech CSE (Cyber Security) student at Jain University, graduating 2027
+🔐 Certified Ethical Hacker (CEH v13)
+🛡️ Interested in SOC analysis, VAPT and security tooling
+🚀 Always learning, always building
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages:**  
-HTML | Bash | Python | JavaScript |SQL 
+**Languages:** Python | JavaScript | SQL | HTML | Bash
 
-**Networking:**  
-TCP/IP | OSI Model | VPNS | Firewalla | DHCP | DNS  
+**Networking:** TCP/IP | OSI Model | DNS | DHCP | VPNs | Firewalls
 
-**Security & Tools:**  
-Kali Linux | Basic Pentesting | XSS Testing  
-Git | GitHub | VS Code | Wireshark | Burp Suite | Metasploits Frameworks | Nmap  
+**SOC & Incident Response:** Alert Triage | Log Analysis | IOC Identification | Phishing Analysis| MITRE ATT&CK
+
+**Security & Tools:** Kali Linux | Windows | Burp Suite | Nmap | Wireshark | Metasploit | Splunk | Microsoft Sentinel | Basic Pen testing | XSS Testing
+
+**Cloud & Dev:** AWS (IAM, EC2, S3, VPC, CloudTrail) | Docker | Git | GitHub | VS Code
 
 ---
 
 ## 🏆 Achievements
 
-- Participated in multiple Hackathons and Secured **1th Place** in **M-Code Hackathon** conducted by (IIEST)
-- Secured 2nd Place in “Chaos or Release” Cybersecurity Event organized by X-Ops Club at Jain University (March 25, 2026).
-- Completed **200+ rooms on TryHackMe** 
-- Achieved **Top 2% Rank** in TryHackMe
-- completed 20+ rooms in picoCTF
+- 🥇 **1st place**, M-Code Hackathon conducted by IIEST
+- 🥈 **2nd place**, "Chaos or Release" Cybersecurity Event organized by X-Ops Club, Jain University (March 25, 2026)
+- 🎯 **TryHackMe:** 200+ rooms completed, top 2% rank
+- 🧪 **PortSwigger Web Security Academy:** 30+ labs solved (SQL injection, XSS, authentication, access control, CSRF, DOM-based vulnerabilities, path traversal) with published write-ups
+- 🚩 **picoCTF:** 20+ challenges completed
+- Participated in multiple hackathons and online/offline CTF competitions
+
+---
+
+## 📜 Certifications
+
+- Certified Ethical Hacker (CEH v13), EC-Council
+- Google Cybersecurity Certificate
+- Cisco Networking Basics
+- Ethical Byte: Cyber Security & Penetration Testing
+
+---
+
+## 📫 Connect
+
+- LinkedIn: [your-linkedin-link](#)
+- Write-ups: [your-writeups-link](#)
 
   
 ---
